@@ -65,7 +65,7 @@ Default users are automatically seeded for testing:
    ```bash
    mvn clean spring-boot:run
    ```
-4. Access the application at `http://localhost:8080`.
+4. Access the application at `http://localhost:8081`.
 
 ## Status
 
